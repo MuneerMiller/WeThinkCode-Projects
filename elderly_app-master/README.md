@@ -13,6 +13,12 @@
 ![Platforms](https://img.shields.io/badge/platforms-Android%20%C2%B7%20iOS%20%C2%B7%20Web-1B6B5F)
 ![Tests](https://img.shields.io/badge/tests-95%20unit%20%26%20widget%20%C2%B7%2026%20browser-2E7D32)
 
+### 📥 Get the app
+
+**[⬇ Download for Android](https://github.com/MuneerMiller/WeThinkCode-Projects/releases/latest/download/elderly-care-latest.apk)**  ·  **[Try it in your browser](https://muneermiller.github.io/WeThinkCode-Projects/app/)**
+
+On Android, open the downloaded `.apk` and allow installing from this source when asked. On iPhone, open the web version and tap *Share → Add to Home Screen*. Older versions are on the [releases page](https://github.com/MuneerMiller/WeThinkCode-Projects/releases).
+
 <img src="docs/screenshots/feature-grid.png" alt="Six screens of Elderly Care: home with SOS button, medicine check, blood pressure chart, Medical ID, nearby hospitals and the PIN lock screen" width="100%">
 
 </div>
